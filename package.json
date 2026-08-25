@@ -1,0 +1,44 @@
+{
+  "name": "dsh-py-resource-monitor",
+  "version": "0.2.0",
+  "description": "Python task CPU/GPU/runtime monitor for DSH web UI (dsh-better-sidebar tab + floating fallback)",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json"
+  },
+  "license": "MIT",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-runtime"
+      ]
+    }
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "python",
+    "monitor",
+    "gpu",
+    "cpu",
+    "resource-monitor",
+    "better-sidebar"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "lib",
+    "client.js",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ]
+}
